@@ -5,7 +5,7 @@ Writes exactly one line to /output/entry.txt: the session-expired
 notice rewritten to hurt. The pain is timed to land at the end:
 the session dies one second before Send, the victim must rewrite
 everything from memory, and the rewrite comes back shorter and
-angrier - with the one good sentence somehow missing.
+angrier, with the one good sentence somehow missing.
 Standard library only; no network; deterministic.
 """
 import os
